@@ -1,4 +1,11 @@
-## Hi there 👋
+### Hi, I'm Aparna 👋
+
+I write C++ for Amadeus's travel pricing systems, and I'm moving into AI engineering:
+LLM applications, retrieval (RAG), agents and fast inference in C++.
+
+- **Now:** learning how LLMs work from first principles, in code
+- **Next:** a RAG assistant that answers questions over public airline fare rules
+- **Tech:** C++, Python, Linux, Git, SQL  · learning PyTorch
 
 <!--
 **AparnaaArun/AparnaaArun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
